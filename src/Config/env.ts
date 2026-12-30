@@ -1,5 +1,9 @@
-export const env= {
-    baseurl:  "https://opensource-demo.orangehrmlive.com",
-    username: "Admin",
-    password: "admin123"
+import dotenv from 'dotenv';
+
+dotenv.config();
+
+export const env = {
+    baseurl: process.env.BASE_URL!,
+    username: process.env.USERNAME!,
+    password: process.env.PASSWORD!
 };
